@@ -3,218 +3,137 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Taller R. Barrera - Tu Mecánico de Confianza</title>
+    <title>R. Barrera | Taller Mecánico</title>
     <style>
-        /* PINTURA Y ESTILOS DE LA PÁGINA */
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #0b132b;
-            color: #ffffff;
+        /* Estilos generales */
+        * {
             margin: 0;
             padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
         }
-
+        body {
+            background-color: #121212;
+            color: #ffffff;
+            line-height: 1.6;
+        }
         header {
-            background-color: #1c2541;
-            padding: 30px 20px;
+            background-color: #1e1e1e;
+            padding: 2.5rem 1rem;
             text-align: center;
-            border-bottom: 4px solid #f15bb5;
+            border-bottom: 4px solid #ff4500;
         }
-
-        h1 {
-            color: #4cc9f0;
-            margin: 0;
-            font-size: 2.2em;
-            text-transform: uppercase;
+        header h1 {
+            font-size: 2.8rem;
+            letter-spacing: 3px;
+            color: #ffffff;
         }
-
-        .subtitulo {
-            color: #ffb703;
+        header p {
+            color: #ff4500;
             font-weight: bold;
-            font-size: 1.1em;
-            margin-top: 10px;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
         }
-
         .container {
-            max-width: 900px;
-            margin: auto;
-            padding: 20px;
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
         }
-
-        .seccion {
-            background-color: #1c2541;
-            border-radius: 12px;
-            padding: 25px;
-            margin-bottom: 25px;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        .hero {
+            text-align: center;
+            padding: 3rem 1.5rem;
+            background: #1a1a1a;
+            border-radius: 10px;
+            margin-bottom: 2rem;
+            border: 1px solid #2a2a2a;
         }
-
-        h2 {
-            color: #4cc9f0;
-            border-bottom: 2px solid #3a506b;
-            padding-bottom: 8px;
-            margin-top: 0;
+        .hero h2 {
+            font-size: 1.8rem;
+            margin-bottom: 0.8rem;
         }
-
-        .foto-container img {
-            width: 100%;
-            max-height: 350px;
-            object-fit: cover;
-            border-radius: 8px;
-            margin-bottom: 15px;
+        .hero p {
+            color: #ccc;
+            margin-bottom: 1.5rem;
         }
-
-        .servicios-grid {
+        .services {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 15px;
-            margin-top: 15px;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
         }
-
-        .tarjeta-servicio {
-            background-color: #0b132b;
-            padding: 15px;
+        .card {
+            background-color: #1e1e1e;
+            padding: 1.8rem;
             border-radius: 8px;
-            border-left: 4px solid #ffb703;
+            border-left: 4px solid #ff4500;
         }
-
-        .lista-mantenimiento ul {
-            columns: 2;
-            -webkit-columns: 2;
-            -moz-columns: 2;
-            list-style-type: '⚡ ';
-            padding-left: 20px;
+        .card h3 {
+            margin-bottom: 0.8rem;
+            color: #ff4500;
         }
-
-        .lista-mantenimiento li {
-            margin-bottom: 8px;
-            color: #e0e1dd;
+        .card p {
+            color: #bbb;
+            font-size: 0.95rem;
         }
-
-        .contacto-box {
-            background: linear-gradient(135deg, #1c2541, #3a506b);
-            border-radius: 12px;
-            padding: 20px;
-        }
-
-        .contacto-item {
-            margin-bottom: 10px;
-            font-size: 1.05em;
-        }
-
-        .contacto-item strong {
-            color: #ffb703;
-        }
-
-        .btn-cita {
+        .btn-whatsapp {
             display: inline-block;
-            background-color: #ffb703;
-            color: #000;
-            padding: 12px 25px;
+            background-color: #25d366;
+            color: #ffffff;
+            padding: 0.9rem 1.8rem;
             text-decoration: none;
             font-weight: bold;
-            border-radius: 25px;
-            margin-top: 15px;
-            text-align: center;
+            border-radius: 6px;
+            font-size: 1rem;
+            transition: background 0.3s ease;
         }
-
-        .btn-cita:hover {
-            background-color: #ff9f1c;
+        .btn-whatsapp:hover {
+            background-color: #1ebe57;
+        }
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background-color: #1e1e1e;
+            color: #777;
+            font-size: 0.9rem;
+            margin-top: 3rem;
         }
     </style>
 </head>
 <body>
 
-    <!-- ENCABEZADO Y LOGO -->
     <header>
-        <h1>TALLER R. BARRERA</h1>
-        <div class="subtitulo">TU MECÁNICO AUTOMOTRIZ DE CONFIANZA</div>
+        <h1>R. BARRERA</h1>
+        <p>Taller Mecánico</p>
     </header>
 
     <div class="container">
+        <section class="hero">
+            <h2>Mantenimiento y Reparación Automotriz</h2>
+            <p>Servicio profesional, diagnóstico preciso y trabajo garantizado para tu vehículo.</p>
+            <!-- REEMPLAZA EL 50200000000 POR TU NÚMERO DE WHATSAPP -->
+            <a href="https://wa.me/50200000000" class="btn-whatsapp" target="_blank">Contactar por WhatsApp</a>
+        </section>
 
-        <!-- CONÓCENOS -->
-        <div class="seccion">
-            <h2>Conóce nuestro taller</h2>
-            
-            <!-- Cambia 'foto1.jpg' por el nombre de tu foto -->
-            <div class="foto-container">
-                <img src="foto1.jpg" alt="Foto Taller R. Barrera">
+        <section class="services">
+            <div class="card">
+                <h3>Mecánica General</h3>
+                <p>Diagnóstico de motor, frenos, suspensión, dirección y afinación completa.</p>
             </div>
-
-            <p>Somos <strong>Taller R. Barrera</strong>, un taller especializado en mecánica e innovación. Te ofrecemos cualquier tipo de servicio para tu auto.</p>
-            <p>Garantizándote excelencia, buen servicio, rapidez, calidad y los mejores acabados para tu coche, ofreciéndote más servicios adicionales.</p>
-            
-            <a href="https://wa.me/5022345" class="btn-cita">📅 Agenda tu cita aquí</a>
-        </div>
-
-        <!-- LISTA DE MANTENIMIENTO Y REPARACIÓN -->
-        <div class="seccion">
-            <h2>Mantenimiento y Reparación</h2>
-            
-            <!-- Cambia 'foto2.jpg' por el nombre de tu foto -->
-            <div class="foto-container">
-                <img src="foto2.jpg" alt="Reparación de motor y piezas">
+            <div class="card">
+                <h3>Mantenimiento Preventivo</h3>
+                <p>Cambios de aceite, revisión de fluidos, fajas y chequeo de seguridad general.</p>
             </div>
-
-            <div class="lista-mantenimiento">
-                <ul>
-                    <li>Mantenimiento de frenos</li>
-                    <li>Reparación de motor</li>
-                    <li>Reparación de transmisión</li>
-                    <li>Mecánica automotriz completa</li>
-                    <li>Inyección electrónica</li>
-                    <li>Diagnóstico para compra de vehículos</li>
-                    <li>Diagnóstico Computarizado</li>
-                    <li>Frenos ABS</li>
-                    <li>Cajas automáticas</li>
-                    <li>Reparación de calefacción y aire acondicionado</li>
-                    <li>Sistemas de diagnóstico de vehículos</li>
-                </ul>
+            <div class="card">
+                <h3>Electromecánica</h3>
+                <p>Diagnóstico de fallas eléctricas, escáner automotriz y reparación del sistema eléctrico.</p>
             </div>
-        </div>
-
-        <!-- NUESTROS SERVICIOS -->
-        <div class="seccion">
-            <h2>Nuestros Servicios Destacados</h2>
-            <div class="servicios-grid">
-                <div class="tarjeta-servicio">
-                    <h3>Servicio de Mantenimiento</h3>
-                    <p>Revisiones regulares para mantener el alto rendimiento de tu vehículo.</p>
-                </div>
-                <div class="tarjeta-servicio">
-                    <h3>Reparación</h3>
-                    <p>Garantiza seguridad y brinda confianza al rodar por la carretera.</p>
-                </div>
-                <div class="tarjeta-servicio">
-                    <h3>Servicios Extra</h3>
-                    <p>Lavado de autos, limpieza profunda de cabina y más.</p>
-                </div>
-            </div>
-        </div>
-
-        <!-- NOS ENFOCAMOS -->
-        <div class="seccion">
-            <h2>Nuestro Compromiso</h2>
-            <p>En Taller R. Barrera evolucionamos para darte lo mejor. Nos apasiona la excelencia y nos comprometemos a entregarte un servicio superior, manteniéndote informado de cada paso y detalle del proceso.</p>
-            <p>Cada auto que entra a nuestro taller es tratado con la máxima delicadeza y precisión, porque tu tranquilidad y la perfección de nuestro trabajo son la prioridad.</p>
-        </div>
-
-        <!-- DATOS DE CONTACTO -->
-        <div class="seccion contacto-box">
-            <h2>DATOS DE CONTACTO</h2>
-            <div class="contacto-item">
-                📍 <strong>DIRECCIÓN:</strong> CV 3ra Calle...
-            </div>
-            <div class="contacto-item">
-                ✉️ <strong>CORREO ELECTRÓNICO:</strong> rbarrera@gmail.com
-            </div>
-            <div class="contacto-item">
-                📞 <strong>TELÉFONO:</strong> +502 2345
-            </div>
-        </div>
-
+        </section>
     </div>
+
+    <footer>
+        <p>&copy; 2026 R. Barrera Taller Mecánico. Todos los derechos reservados.</p>
+    </footer>
 
 </body>
 </html>
